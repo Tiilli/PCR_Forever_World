@@ -446,6 +446,11 @@ hash = "1f94317ea1eac1940a17b2672c355dc4bdda6bef1dfd09b7b27cf78b589bf443"
 metafile = true
 
 [[files]]
+file = "mods/freecam.pw.toml"
+hash = "956925160888e1f05887dc1a5a97ba91ce0288b967d4d1dc826af52c737b1a29"
+metafile = true
+
+[[files]]
 file = "mods/friends-and-foes.pw.toml"
 hash = "a1fbcf91786df5ed0a320f87e50625c9f501117c77eeb5c8f1010edf50c4271e"
 metafile = true
@@ -597,6 +602,11 @@ hash = "5c8fbfc836503191ce4e05444ee78a7f0f130955b366fdb37e9ab7e430c2d0e6"
 [[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "36ae4fa6652d52f01e0fd635b7a1ec5a1fcb9245cb1ad23845d54056bc8862c8"
+metafile = true
+
+[[files]]
+file = "mods/minihud.pw.toml"
+hash = "87fd5535ecca439986738ba91249b94d7a264a28753c5af75ca384f26c4526f8"
 metafile = true
 
 [[files]]
