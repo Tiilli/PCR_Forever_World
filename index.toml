@@ -387,7 +387,7 @@ metafile = true
 
 [[files]]
 file = "mods/elytra-contrails-mod.pw.toml"
-hash = "fbc8e55068207654aa74f0387a0d0d9e670416d81947ee21effb4a367d2042f9"
+hash = "ee1693c0844de3b57ef1e88bbe31e6c22b4bab56e81086046ba8eaba1700d16a"
 metafile = true
 
 [[files]]
@@ -422,7 +422,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "a4c31d16582621909eba9f06a34f03114d212c7e684c8dbc9991fb12a42e043b"
+hash = "dc58c1bbf0b6344f84dcd6f57cd67d61e0eaec018e5492ef93b858dfdbcd4324"
 metafile = true
 
 [[files]]
