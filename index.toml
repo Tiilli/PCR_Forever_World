@@ -191,11 +191,6 @@ hash = "19be370efee84d7952b101e71883468d8d82b81041567ed4113149e6658de31a"
 metafile = true
 
 [[files]]
-file = "mods/animaticarefabricated.pw.toml"
-hash = "1d168a2555c8b0df1aed91702f90a2f9d42939618711aeebbbd7f5fe0a9953d2"
-metafile = true
-
-[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "b8a9a9361b6ada755edd3877b387f08725e61cb8b353347aafcd5c20a3c353f6"
 metafile = true
